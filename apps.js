@@ -21,8 +21,8 @@ const apps = [
     url: 'https://github.com/kodomonorio-ui/my-apps/releases/download/1/machi-aruki-log-1.0.1.apk'
   },
   {
-    name: 'default.apk',
-    description: 'GitHub Releasesで公開中のAndroidアプリです。',
+    name: '備品管理',
+    description: '備品を管理するアプリです。',
     url: 'https://github.com/kodomonorio-ui/my-apps/releases/download/1/default.apk'
   }
 ];
