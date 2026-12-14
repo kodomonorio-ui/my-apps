@@ -1,6 +1,11 @@
 // アプリを追加するには、以下の項目をコピーして名前・説明・URLを編集します。
 const apps = [
   {
+    name: 'welcome-home',
+    description: '指定したWi-Fiにスマホが接続したときに、設定した音楽を再生するアプリです。',
+    url: 'https://github.com/kodomonorio-ui/my-apps/releases/download/2/WelcomeHome-1.0.apk'
+  },
+  {
     name: '手書きメモ',
     description: '手書きでメモを残せるアプリです。',
     url: 'https://github.com/kodomonorio-ui/my-apps/releases/download/1/app-debug.apk'
